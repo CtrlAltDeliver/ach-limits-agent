@@ -1,0 +1,13 @@
+{
+ "transactions": 1067,
+ "limits": {
+  "debit Monthly volume": "166994",
+  "debit Average transaction": "547",
+  "debit Maximum transaction": "1043",
+  "debit Maximum daily volume": "44463",
+  "credit Monthly volume": "4128",
+  "credit Average transaction": "185",
+  "credit Maximum transaction": "334",
+  "credit Maximum daily volume": "1817"
+ }
+}
